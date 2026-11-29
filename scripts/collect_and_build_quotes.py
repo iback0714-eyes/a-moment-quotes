@@ -202,7 +202,6 @@ class Candidate:
     source_type: str
     author: Optional[str] = None
     category: str = "위로"
-    status: str = "approved"
     explanation: Optional[str] = None
     source_title: Optional[str] = None
     source_reference: Optional[str] = None
@@ -273,7 +272,7 @@ def infer_category(text: str) -> str:
     return "인생"
 
 
-def build_existing_schema_payload(
+def build_auto_approved_payload(
     raw_items: List[Candidate],
     existing_payload: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
@@ -294,8 +293,6 @@ def build_existing_schema_payload(
     added_count = 0
 
     for item in raw_items:
-        if item.source_type == "reader_submission" and item.status != "approved":
-            continue
         text = normalize_text(item.raw_text)
         if not passes_hard_filters(text):
             continue
@@ -314,9 +311,9 @@ def build_existing_schema_payload(
             "displayText": text,
             "originalText": None,
             "originalLanguage": "ko",
-            "author": (item.author or "A Moment 큐레이션").strip(),
+            "author": (item.author or "A Moment 자동 큐레이션").strip(),
             "sourceTitle": item.source_title or "A Moment 문구 허브",
-            "sourceReference": item.source_reference or f"검수 승인 ({item.source_type})",
+            "sourceReference": item.source_reference or f"자동 검수 반영 ({item.source_type})",
             "explanation": item.explanation or "잠시 멈춰 호흡과 여백을 돌아보도록 돕는 문구입니다.",
             "category": category,
             "rightsStatus": "editorial_summary",
@@ -349,7 +346,6 @@ def load_candidates_from_json(path: Path) -> List[Candidate]:
                 source_type=entry.get("sourceType", "public_dataset"),
                 author=entry.get("author"),
                 category=entry.get("category", "위로"),
-                status=entry.get("status", "approved"),
                 explanation=entry.get("explanation"),
                 source_title=entry.get("sourceTitle"),
                 source_reference=entry.get("sourceReference"),
@@ -375,7 +371,7 @@ def main() -> None:
         }
 
     candidates = load_candidates_from_json(seed_path) + load_candidates_from_json(submissions_path)
-    payload = build_existing_schema_payload(candidates, existing_payload)
+    payload = build_auto_approved_payload(candidates, existing_payload)
 
     dist_path.parent.mkdir(parents=True, exist_ok=True)
     dist_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
