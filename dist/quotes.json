@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-29T12:59:44.147880+00:00",
+  "constraints": {
+    "minLength": 10,
+    "maxLength": 36,
+    "idealRange": [
+      16,
+      32
+    ]
+  },
+  "totalCount": 7,
+  "items": [
+    {
+      "id": "q_5cc1227729",
+      "text": "잠시 멈춰 서서 숨을 고릅니다.",
+      "author": "",
+      "category": "breath",
+      "length": 17,
+      "sourceType": "public_dataset",
+      "updatedAt": "2026-11-29T12:59:44.140495+00:00"
+    },
+    {
+      "id": "q_18a3f7c72c",
+      "text": "서두르지 않아도 지금으로 충분합니다.",
+      "author": "",
+      "category": "stillness",
+      "length": 20,
+      "sourceType": "public_dataset",
+      "updatedAt": "2026-11-29T12:59:44.140553+00:00"
+    },
+    {
+      "id": "q_af7d49e872",
+      "text": "창밖의 빛이 머무는 속도를 바라봅니다.",
+      "author": "",
+      "category": "perspective",
+      "length": 21,
+      "sourceType": "public_dataset",
+      "updatedAt": "2026-11-29T12:59:44.140559+00:00"
+    },
+    {
+      "id": "q_6ec61e8f52",
+      "text": "들숨에 어깨를 풀고 날숨에 마음을 놓습니다.",
+      "author": "",
+      "category": "breath",
+      "length": 24,
+      "sourceType": "ai_seed",
+      "updatedAt": "2026-11-29T12:59:44.140565+00:00"
+    },
+    {
+      "id": "q_973bb81aae",
+      "text": "고요한 여백 속에서 오늘의 방향을 찾습니다.",
+      "author": "",
+      "category": "stillness",
+      "length": 24,
+      "sourceType": "ai_seed",
+      "updatedAt": "2026-11-29T12:59:44.140570+00:00"
+    },
+    {
+      "id": "q_7c576d3059",
+      "text": "아무것도 하지 않는 짧은 순간이 하루를 지탱합니다.",
+      "author": "",
+      "category": "stillness",
+      "length": 28,
+      "sourceType": "ai_seed",
+      "updatedAt": "2026-11-29T12:59:44.140574+00:00"
+    },
+    {
+      "id": "q_5f5e45bb8b",
+      "text": "바람이 스치는 소리에 잠시 귀를 기울입니다.",
+      "author": "독자 추천",
+      "category": "rest",
+      "length": 24,
+      "sourceType": "reader_submission",
+      "updatedAt": "2026-11-29T12:59:44.140935+00:00"
+    }
+  ]
+}
