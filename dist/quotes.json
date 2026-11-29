@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "updatedAt": "2026-11-29",
   "quotes": [
     {
@@ -263,6 +263,20 @@
       "author": "독자 추천",
       "sourceTitle": "A Moment 문구 허브",
       "sourceReference": "검수 승인 (reader_submission)",
+      "explanation": "잠시 멈춰 호흡과 여백을 돌아보도록 돕는 문구입니다.",
+      "category": "위로",
+      "rightsStatus": "editorial_summary",
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "Q020",
+      "quoteType": "SUMMARY",
+      "displayText": "검수 대기 중인 예시 문구입니다.",
+      "originalText": null,
+      "originalLanguage": "ko",
+      "author": "익명",
+      "sourceTitle": "A Moment 문구 허브",
+      "sourceReference": "자동 검수 반영 (reader_submission)",
       "explanation": "잠시 멈춰 호흡과 여백을 돌아보도록 돕는 문구입니다.",
       "category": "위로",
       "rightsStatus": "editorial_summary",
