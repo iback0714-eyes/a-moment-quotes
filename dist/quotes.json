@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updatedAt": "2026-11-29",
   "quotes": [
     {
@@ -209,6 +209,62 @@
       "sourceReference": "허브 승인 문구",
       "explanation": "화면이나 생각에서 벗어나 주변의 빛과 공간의 흐름을 조용히 관찰하는 문구입니다.",
       "category": "철학",
+      "rightsStatus": "editorial_summary",
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "Q016",
+      "quoteType": "SUMMARY",
+      "displayText": "들숨에 어깨를 풀고 날숨에 마음을 놓습니다.",
+      "originalText": null,
+      "originalLanguage": "ko",
+      "author": "A Moment 큐레이션",
+      "sourceTitle": "A Moment 문구 허브",
+      "sourceReference": "검수 승인 (ai_seed)",
+      "explanation": "잠시 멈춰 호흡과 여백을 돌아보도록 돕는 문구입니다.",
+      "category": "위로",
+      "rightsStatus": "editorial_summary",
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "Q017",
+      "quoteType": "SUMMARY",
+      "displayText": "고요한 여백 속에서 오늘의 방향을 찾습니다.",
+      "originalText": null,
+      "originalLanguage": "ko",
+      "author": "A Moment 큐레이션",
+      "sourceTitle": "A Moment 문구 허브",
+      "sourceReference": "검수 승인 (ai_seed)",
+      "explanation": "잠시 멈춰 호흡과 여백을 돌아보도록 돕는 문구입니다.",
+      "category": "위로",
+      "rightsStatus": "editorial_summary",
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "Q018",
+      "quoteType": "SUMMARY",
+      "displayText": "아무것도 하지 않는 짧은 순간이 하루를 지탱합니다.",
+      "originalText": null,
+      "originalLanguage": "ko",
+      "author": "A Moment 큐레이션",
+      "sourceTitle": "A Moment 문구 허브",
+      "sourceReference": "검수 승인 (ai_seed)",
+      "explanation": "잠시 멈춰 호흡과 여백을 돌아보도록 돕는 문구입니다.",
+      "category": "위로",
+      "rightsStatus": "editorial_summary",
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "Q019",
+      "quoteType": "SUMMARY",
+      "displayText": "바람이 스치는 소리에 잠시 귀를 기울입니다.",
+      "originalText": null,
+      "originalLanguage": "ko",
+      "author": "독자 추천",
+      "sourceTitle": "A Moment 문구 허브",
+      "sourceReference": "검수 승인 (reader_submission)",
+      "explanation": "잠시 멈춰 호흡과 여백을 돌아보도록 돕는 문구입니다.",
+      "category": "위로",
       "rightsStatus": "editorial_summary",
       "reviewStatus": "approved"
     }
