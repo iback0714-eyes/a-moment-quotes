@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T12:59:44.147880+00:00",
+  "updatedAt": "2026-11-29T13:32:50.197392+00:00",
   "constraints": {
     "minLength": 10,
     "maxLength": 36,
