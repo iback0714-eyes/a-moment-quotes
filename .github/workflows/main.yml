@@ -2,7 +2,7 @@ name: Update A Moment Quotes JSON
 
 on:
   schedule:
-    - cron: '0 0 * * 1' # 매주 월요일 09:00 KST (UTC 00:00) 자동 수집 및 빌드
+    - cron: '0 0 * * 1'
   push:
     paths:
       - 'data/seed_candidates.json'
@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 jobs:
-  build-quotes:
+  build-and-deploy-quotes:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -25,15 +25,15 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Run quote collector and readability filter
+      - name: Auto-collect, filter, and build dist/quotes.json without manual approval
         run: python3 scripts/collect_and_build_quotes.py
 
-      - name: Commit updated dist/quotes.json
+      - name: Commit and push updated dist/quotes.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add dist/quotes.json
           if ! git diff --cached --quiet; then
-            git commit -m "chore(quotes): update curated quotes.json"
+            git commit -m "chore(quotes): weekly auto-sync dist/quotes.json"
             git push
           fi
