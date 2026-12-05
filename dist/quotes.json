@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "updatedAt": "2026-12-05",
   "quotes": [
     {
@@ -127,6 +127,57 @@
       "category": "철학",
       "rightsStatus": "editorial_summary",
       "reviewStatus": "approved"
+    },
+    {
+      "id": "q_e2a1962dd9",
+      "quoteType": "EXACT_QUOTE",
+      "displayText": "잎새에 이는 바람에도 나는 괴로워했다.",
+      "originalText": "잎새에 이는 바람에도 나는 괴로워했다.",
+      "originalLanguage": "ko",
+      "author": "윤동주",
+      "authorDeathYear": 1945,
+      "sourceTitle": "서시 (『하늘과 바람과 별과 시』)",
+      "sourceReference": "1941년 작 · 1955년 증보판 표기",
+      "sourceUrl": "https://ko.wikisource.org/wiki/하늘과_바람과_별과_시_(1955년)/서시",
+      "explanation": "잎새에 이는 바람 같은 작은 일에도 흔들렸던 사람의 고백입니다. 부끄러움을 아는 마음이 끝내 자기 길을 걷게 합니다.",
+      "category": "인생",
+      "rightsStatus": "public_domain",
+      "reviewStatus": "approved",
+      "addedFrom": "2026-12-05.md"
+    },
+    {
+      "id": "q_5a0efd58ef",
+      "quoteType": "TRANSLATION",
+      "displayText": "아프게 하는 것은 그 일이 아니라 내 판단, 그 판단은 지금 지울 수 있습니다.",
+      "originalText": "If thou art pained by any external thing, it is not this thing that disturbs thee, but thy own judgement about it. And it is in thy power to wipe out this judgement now.",
+      "originalLanguage": "en",
+      "author": "마르쿠스 아우렐리우스",
+      "authorDeathYear": 180,
+      "sourceTitle": "명상록 (Meditations) 제8권 47절",
+      "sourceReference": "George Long 영역(1862) · 퍼블릭 도메인",
+      "sourceUrl": "https://standardebooks.org/ebooks/marcus-aurelius/meditations/george-long/text/single-page",
+      "explanation": "아픔에 붙는 내 해석을 잠깐 내려놓으라는 글입니다. 마음을 무겁게 하는 일과 그 일을 보는 내 판단을 갈라 적어 보세요.",
+      "category": "철학",
+      "rightsStatus": "public_domain",
+      "reviewStatus": "approved",
+      "addedFrom": "2026-12-05.md"
+    },
+    {
+      "id": "q_5b9bc65e10",
+      "quoteType": "TRANSLATION",
+      "displayText": "아직 풀리지 않은 것들 앞에서 참을성을 가지고, 그 물음들을 사랑해 보세요.",
+      "originalText": "Geduld zu haben gegen alles Ungelöste in Ihrem Herzen und zu versuchen, die Fragen selbst liebzuhaben wie verschlossene Stuben und wie Bücher, die in einer sehr fremden Sprache geschrieben sind.",
+      "originalLanguage": "de",
+      "author": "라이너 마리아 릴케",
+      "authorDeathYear": 1926,
+      "sourceTitle": "젊은 시인에게 보내는 편지 (Briefe an einen jungen Dichter)",
+      "sourceReference": "1903년 7월 16일자 편지 · 퍼블릭 도메인",
+      "sourceUrl": "https://rilke.de/briefe/160703.htm",
+      "explanation": "답을 서둘러 얻으려는 마음을 붙잡아 주는 문장입니다. 아직 열지 못한 방처럼, 그 물음을 품고 살아가 보세요.",
+      "category": "위로",
+      "rightsStatus": "public_domain",
+      "reviewStatus": "approved",
+      "addedFrom": "2026-12-05.md"
     }
   ]
 }
