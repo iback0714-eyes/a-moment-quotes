@@ -1,0 +1,39 @@
+name: Update A Moment Quotes JSON
+
+on:
+  schedule:
+    - cron: '0 0 * * 1'
+  push:
+    paths:
+      - 'data/seed_candidates.json'
+      - 'data/reader_submissions.json'
+      - 'scripts/collect_and_build_quotes.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-quotes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run quote collector and readability filter
+        run: python3 scripts/collect_and_build_quotes.py
+
+      - name: Commit updated dist/quotes.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add dist/quotes.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(quotes): update curated quotes.json"
+            git push
+          fi
