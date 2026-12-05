@@ -1,39 +1,44 @@
-name: Update A Moment Quotes JSON
+name: Build A Moment Quotes JSON
 
 on:
-  schedule:
-    - cron: '0 0 * * 1'
   push:
+    branches: [main]
     paths:
-      - 'data/seed_candidates.json'
-      - 'data/reader_submissions.json'
-      - 'scripts/collect_and_build_quotes.py'
+      - "reports/**"
+      - "data/reader_submissions.json"
+      - "data/blocklist.json"
+      - "scripts/build_quotes.py"
+      - ".github/workflows/main.yml"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: amoment-quotes
+  cancel-in-progress: false
+
 jobs:
-  build-and-deploy-quotes:
+  build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: "3.12"
 
-      - name: Auto-collect, filter, and build dist/quotes.json without manual approval
-        run: python3 scripts/collect_and_build_quotes.py
+      - name: Build dist/quotes.json
+        run: python scripts/build_quotes.py
 
-      - name: Commit and push updated dist/quotes.json
+      - name: Commit if changed
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add dist/quotes.json
-          if ! git diff --cached --quiet; then
-            git commit -m "chore(quotes): weekly auto-sync dist/quotes.json"
+          if git status --porcelain dist/quotes.json | grep -q .; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add dist/quotes.json
+            git commit -m "quotes.json 자동 갱신"
             git push
+          else
+            echo "quotes.json 변경 없음"
           fi
