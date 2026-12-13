@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "updatedAt": "2026-12-13",
   "quotes": [
     {
@@ -263,6 +263,91 @@
       "rightsStatus": "public_domain",
       "reviewStatus": "approved",
       "addedFrom": "2026-12-06.md"
+    },
+    {
+      "id": "q_77cfe1409b",
+      "quoteType": "EXACT_QUOTE",
+      "displayText": "나 보기가 역겨워 가실 때에는 죽어도 아니 눈물 흘리오리다.",
+      "originalText": "나 보기가 역겨워 가실 때에는 죽어도 아니 눈물 흘리오리다.",
+      "originalLanguage": "ko",
+      "author": "김소월",
+      "authorDeathYear": 1934,
+      "sourceTitle": "진달래꽃",
+      "sourceReference": "시집 『진달래꽃』(1925) 수록 표제시 · 위키문헌 현대어본",
+      "sourceUrl": "https://ko.wikisource.org/wiki/진달래꽃_(시집)/진달래꽃",
+      "explanation": "이별을 원망 없이 받아들이는 마음입니다. 조용한 기타 위로 번지는 이문세의 「가로수 그늘 아래 서면」이, 눈물을 삼킨 이 시의 담담한 체념 곁에 놓입니다.",
+      "category": "위로",
+      "rightsStatus": "public_domain",
+      "reviewStatus": "approved",
+      "addedFrom": "2026-12-13.md"
+    },
+    {
+      "id": "q_c1e13c220d",
+      "quoteType": "TRANSLATION",
+      "displayText": "궁하면 홀로 자신을 닦고, 뜻을 얻으면 세상까지 함께 좋게 한다.",
+      "originalText": "窮則獨善其身；達則兼善天下",
+      "originalLanguage": "zh",
+      "author": "맹자",
+      "authorDeathYear": -289,
+      "sourceTitle": "맹자 (孟子) 진심상 (盡心上)",
+      "sourceReference": "제9장 孟子謂宋句踐 · 기원전 3세기",
+      "sourceUrl": "https://zh.wikisource.org/wiki/孟子/盡心上",
+      "explanation": "홀로일 때 자신을 닦고, 뜻을 얻으면 세상까지 함께 좋게 하라는 말입니다. 사람을 향해 나아가는 걸음에 안치환의 「사람이 꽃보다 아름다워」를 얹어 봅니다.",
+      "category": "인생",
+      "rightsStatus": "public_domain",
+      "reviewStatus": "approved",
+      "addedFrom": "2026-12-13.md"
+    },
+    {
+      "id": "q_6ad627f216",
+      "quoteType": "TRANSLATION",
+      "displayText": "자기 쪽 주장만 아는 사람은 그 사안을 거의 알지 못한다.",
+      "originalText": "He who knows only his own side of the case, knows little of that.",
+      "originalLanguage": "en",
+      "author": "존 스튜어트 밀",
+      "authorDeathYear": 1873,
+      "sourceTitle": "자유론 (On Liberty) 제2장",
+      "sourceReference": "사상과 토론의 자유 · 1859년 초판 · 퍼블릭 도메인",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+      "explanation": "내 쪽 주장만 아는 사람은 그 사안을 모르는 것입니다. 반대편에서 들려오는 조니 미첼의 「Both Sides, Now」가 굳은 귀를 열게 합니다.",
+      "category": "철학",
+      "rightsStatus": "public_domain",
+      "reviewStatus": "approved",
+      "addedFrom": "2026-12-13.md"
+    },
+    {
+      "id": "q_2127b9b7f1",
+      "quoteType": "TRANSLATION",
+      "displayText": "내 안의 것을 다 꺼내 놓기 전에 어떻게 세상을 떠날 수 있겠는가.",
+      "originalText": "Ah! how could I possibly quit the world before bringing forth all that I felt it was my vocation to produce?",
+      "originalLanguage": "en",
+      "author": "루트비히 판 베토벤",
+      "authorDeathYear": 1827,
+      "sourceTitle": "하일리겐슈타트 유서 — 동생 카를·요한에게 (1802년 10월 6일)",
+      "sourceReference": "Beethoven's Letters 1790-1826 제1권 26번 편지 · 레이디 월리스 영역(1866)",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/13065/pg13065.txt",
+      "explanation": "청력을 잃어도 예술이 그를 붙들었습니다. 같은 절벽에 서서 다시 일어선 베토벤 교향곡 7번 2악장(카를로스 클라이버, 빈 필하모닉)을 권합니다.",
+      "category": "동기부여",
+      "rightsStatus": "public_domain",
+      "reviewStatus": "approved",
+      "addedFrom": "2026-12-13.md"
+    },
+    {
+      "id": "q_217a49ff85",
+      "quoteType": "TRANSLATION",
+      "displayText": "인간은 애쓰는 한 헤매기 마련이다.",
+      "originalText": "Es irrt der Mensch so lang er strebt.",
+      "originalLanguage": "de",
+      "author": "요한 볼프강 폰 괴테",
+      "authorDeathYear": 1832,
+      "sourceTitle": "파우스트 (Faust) 1부 — 천상의 서곡",
+      "sourceReference": "Prolog im Himmel · 신(DER HERR)의 대사 · 1808",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt",
+      "explanation": "인간은 애쓰는 한 헤맨다는 말입니다. 헤매며 걷는 길을 노래한 한대수의 「행복의 나라로」를 곁에 두고 들어 보세요.",
+      "category": "위로",
+      "rightsStatus": "public_domain",
+      "reviewStatus": "approved",
+      "addedFrom": "2026-12-13.md"
     }
   ]
 }
